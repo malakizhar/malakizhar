@@ -1,28 +1,485 @@
-# 💫 About Me
-Full-Stack Web Developer (MERN) with 3+ years of experience building scalable web applications.  
-Mobile App Developer (Flutter) with 2+ years of experience delivering cross-platform apps.  
+# 👋 Hi, I'm Malak Izhar
 
-🔭 Currently building scalable SaaS and full-stack applications  
-🌱 Learning DevOps (CI/CD, Docker, Cloud Deployment)  
-🤝 Open to collaboration on web & mobile products  
-💬 Ask me about MERN, Flutter, APIs, and system architecture  
-⚡ I research deeply before building to ensure the best solution
+<!-- ===================== ANIMATED HEADER ===================== -->
 
+<h1 align="center">
+  <img
+    src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&duration=2200&pause=700&color=00ADB5&center=true&vCenter=true&width=1000&lines=Hi+👋+I'm+Malak+izhar;Full+Stack+Web+Developer;Flutter+Mobile+App+Developer;MERN+Stack+Developer;Software+Engineer;Building+Modern+Digital+Solutions"
+    alt="Malak Izhar animated introduction"
+  />
+</h1>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/malak-izhar) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:malakizhar81@gmail.com) 
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-Available%20for%20Projects-00ADB5?style=for-the-badge" alt="Available for projects" />
+  <img src="https://img.shields.io/badge/Experience-1%2B%20Years-1E90FF?style=for-the-badge" alt="3 plus years experience" />
+  <img src="https://img.shields.io/badge/Focus-Web%20%7C%20Mobile%20%7C%20AI-28A745?style=for-the-badge" alt="Development focus" />
+</p>
 
-# 💻 Tech Stack:
-![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Linode](https://img.shields.io/badge/linode-00A95C?style=for-the-badge&logo=linode&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![Web3.js](https://img.shields.io/badge/web3.js-F16822?style=for-the-badge&logo=web3.js&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Jest](https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white) ![Testing-Library](https://img.shields.io/badge/-TestingLibrary-%23E33332?style=for-the-badge&logo=testing-library&logoColor=white) ![Cypress](https://img.shields.io/badge/-cypress-%23E5E5E5?style=for-the-badge&logo=cypress&logoColor=058a5e) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=malakizhar&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=malakizhar&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=malakizhar&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=malakizhar&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+<p align="center">
+  <a href="https://github.com/malakizhar">
+    <img src="https://img.shields.io/badge/GitHub-malakizhar-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub profile" />
+  </a>
+  <a href="https://www.linkedin.com/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn profile" />
+  </a>
+  <a href="https://www.softea.tech">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-00ADB5?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" />
+  </a>
+</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=malakizhar&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+# 👨‍💻 About Me
+
+<table>
+<tr>
+<td width="60%">
+
+💫 About Me
+
+Founder & CEO of SoftEA Technologies | Full-Stack Web Developer | Flutter Mobile App Developer
+
+Full-Stack Web Developer (MERN) with 3+ years of experience building scalable web applications.
+Mobile App Developer (Flutter) with 2+ years of experience delivering cross-platform applications.
+
+As the Founder & CEO of SoftEA Technologies, I focus on building modern digital solutions, developing scalable software products, and helping businesses transform their ideas into technology.
+
+🔭 Currently building scalable SaaS and full-stack applications
+🏢 Founder & CEO of SoftEA Technologies
+🌱 Learning DevOps (CI/CD, Docker, Cloud Deployment)
+🤝 Open to collaboration on web and mobile products
+💬 Ask me about MERN, Flutter, APIs, and system architecture
+⚡ I research deeply before building to ensure the best solution
+</td>
+<td width="40%" align="center">
+
+<img
+  src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"
+  width="320"
+  alt="Developer coding animation"
+/>
+
+</td>
+</tr>
+</table>
+
+---
+
+# 🎯 What I Do
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+## 🌐 Web Development
+
+- Business websites
+- Portfolio websites
+- Admin dashboards
+- E-commerce platforms
+- MERN stack applications
+- Next.js applications
+- REST API integrations
+- Responsive web applications
+- Website redesign and maintenance
+- Full Stack development
+
+</td>
+<td width="50%" valign="top">
+
+## 📱 Mobile App Development
+
+- Flutter Android applications
+- Flutter iOS applications
+- Firebase applications
+- SQLite offline applications
+- REST API mobile applications
+- Real-time applications
+- GPS and location-based applications
+- Push notifications
+- Business applications
+- Cross-platform applications
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+## 🖥️ Software Development
+
+- Custom software development
+- Database management systems
+- Business management applications
+- Inventory management systems
+- Admin management systems
+- Desktop application development
+- API development
+- Application optimization
+
+</td>
+<td width="50%" valign="top">
+
+## 🤖 AI & Emerging Technologies
+
+- Machine Learning fundamentals
+- Computer Vision
+- OpenCV
+- AI API integration
+- AI-powered applications
+- Intelligent application features
+- AI-assisted development
+- Exploring modern AI technologies
+
+</td>
+</tr>
+</table>
+
+---
+
+# 🛠️ Technology Stack
+
+## Frontend Development
+
+<p align="center">
+  <img
+    src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,vue,tailwind,bootstrap&perline=8"
+    alt="Frontend technologies"
+  />
+</p>
+
+## Backend Development
+
+<p align="center">
+  <img
+    src="https://skillicons.dev/icons?i=nodejs,express&perline=4"
+    alt="Backend technologies"
+  />
+</p>
+
+## Mobile App Development
+
+<p align="center">
+  <img
+    src="https://skillicons.dev/icons?i=flutter,dart,firebase&perline=3"
+    alt="Mobile development technologies"
+  />
+</p>
+
+## Databases
+
+<p align="center">
+  <img
+    src="https://skillicons.dev/icons?i=mongodb,firebase,sqlite,mysql&perline=4"
+    alt="Database technologies"
+  />
+</p>
+
+## AI & Machine Learning
+
+<p align="center">
+  <img
+    src="https://skillicons.dev/icons?i=python,opencv&perline=4"
+    alt="AI and machine learning technologies"
+  />
+</p>
+
+## Development Tools
+
+<p align="center">
+  <img
+    src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,postman,figma,linux&perline=8"
+    alt="Development tools"
+  />
+</p>
+
+---
+
+# 💪 Professional Skills
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Flutter-Mobile%20Development-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/React-Frontend%20Development-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
+  <img src="https://img.shields.io/badge/Node.js-Backend%20Development-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Next.js-Web%20Development-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Express.js-REST%20APIs-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
+  <img src="https://img.shields.io/badge/Firebase-Cloud%20Services-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
+  <img src="https://img.shields.io/badge/MongoDB-Database-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/SQLite-Offline%20Database-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
+  <img src="https://img.shields.io/badge/CCNA-Certified-1E90FF?style=for-the-badge" alt="CCNA Certified" />
+</p>
+
+---
+
+# 💼 Development Services
+
+<table>
+<tr>
+<td valign="top">
+
+### Web Services
+
+- Full Stack Development
+- MERN Stack Development
+- React.js Development
+- Next.js Development
+- Vue.js Development
+- Responsive Website Development
+- Admin Dashboard Development
+- API Development
+- Website Maintenance
+- Bug Fixing
+
+</td>
+<td valign="top">
+
+### App Services
+
+- Flutter App Development
+- Android App Development
+- iOS App Development
+- Firebase Integration
+- SQLite Integration
+- API Integration
+- Push Notifications
+- GPS Integration
+- Offline Applications
+- App Maintenance
+
+</td>
+<td valign="top">
+
+### Software and AI
+
+- Custom Software Development
+- Database Management
+- Business Applications
+- Machine Learning Fundamentals
+- Computer Vision
+- OpenCV
+- AI API Integration
+- Workflow Automation
+
+</td>
+</tr>
+</table>
+
+---
+
+# 📂 Featured Projects
+
+## 🚚 PakTruck - MoverConnect
+
+A mobile-based goods transportation marketplace designed to connect truck drivers and customers across Pakistan.
+
+**Technology:** Flutter, Dart, Firebase, Cloud Firestore, Firebase Authentication, Firebase Messaging, OpenStreetMap.
+
+Main features:
+
+- Customer and driver applications
+- Load posting and truck discovery
+- Driver and customer matching
+- Real-time load management
+- GPS and location tracking
+- Driver verification
+- Push notifications
+- Driver interest and confirmation system
+- Reviews and favorites
+- Admin management system
+- Cloud-based data synchronization
+
+🏆 Winner of the Zindagi Prize competition.
+
+---
+
+## 💻 Full Stack Web Applications
+
+Modern web applications built using React, Next.js, Node.js, Express.js and MongoDB.
+
+Main features:
+
+- Responsive user interfaces
+- Authentication and authorization
+- REST API development
+- Database integration
+- Admin dashboards
+- Dynamic content management
+- Full Stack application architecture
+
+---
+
+## 📱 Flutter & Firebase Applications
+
+Cross-platform mobile applications focused on performance, usability and real-world business requirements.
+
+Main features:
+
+- Android and iOS development
+- Firebase Authentication
+- Cloud Firestore integration
+- Push notifications
+- Offline database integration
+- API connectivity
+- Modern mobile UI
+
+---
+
+## 🤖 AI & Computer Vision Projects
+
+Exploring intelligent software solutions using Python, machine learning and OpenCV.
+
+Main focus:
+
+- Computer Vision
+- Image processing
+- Machine Learning fundamentals
+- AI integration
+- Intelligent application development
+
+---
+
+# 📊 GitHub Statistics
+
+<p align="center">
+  <a href="https://github.com/malakizhar">
+    <img
+      width="49%"
+      src="https://github-readme-stats.vercel.app/api?username=malakizhar&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"
+      alt="Izhar Ul Haq GitHub statistics"
+    />
+  </a>
+  <a href="https://github.com/malakizhar">
+    <img
+      width="49%"
+      src="https://github-readme-stats.vercel.app/api/top-langs/?username=malakizhar&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
+      alt="Izhar Ul Haq most used languages"
+    />
+  </a>
+</p>
+
+---
+
+# 🔥 GitHub Streak
+
+<p align="center">
+  <a href="https://git.io/streak-stats">
+    <img
+      src="https://streak-stats.demolab.com?user=malakizhar&theme=tokyonight&hide_border=true&border_radius=10"
+      alt="Izhar Ul Haq GitHub streak"
+    />
+  </a>
+</p>
+
+---
+
+# 📈 Contribution Activity
+
+<p align="center">
+  <a href="https://github.com/malakizhar">
+    <img
+      src="https://github-readme-activity-graph.vercel.app/graph?username=malakizhar&theme=tokyo-night&hide_border=true&area=true"
+      alt="Izhar Ul Haq GitHub contribution graph"
+    />
+  </a>
+</p>
+
+---
+
+# 🏅 Development Focus
+
+<p align="center">
+  <img src="https://img.shields.io/badge/MERN%20Stack-Full%20Stack%20Development-00ADB5?style=for-the-badge" alt="MERN stack development" />
+  <img src="https://img.shields.io/badge/Flutter-Mobile%20Applications-02569B?style=for-the-badge" alt="Flutter development" />
+  <img src="https://img.shields.io/badge/Firebase-Backend%20Services-FFCA28?style=for-the-badge" alt="Firebase development" />
+  <img src="https://img.shields.io/badge/AI-Computer%20Vision-8A2BE2?style=for-the-badge" alt="AI development" />
+</p>
+
+---
+
+# 🎓 Education
+
+- Bachelor of Science in Software Engineering (BSSE)
+- CECOS University, Peshawar, Pakistan
+- Study period: 2023 to 2027
+- Current focus: Software Engineering, Web Development, Mobile Applications and AI
+
+---
+
+# 🌱 Current Learning
+
+- Advanced Flutter architecture
+- Next.js development
+- Advanced MERN stack development
+- Artificial Intelligence
+- Machine Learning fundamentals
+- Computer Vision and OpenCV
+- SaaS product development
+- Cloud technologies
+- Software testing
+- Application performance optimization
+
+---
+
+# 🤝 Available For
+
+- Freelance projects
+- Remote development work
+- Full Stack web development
+- Flutter application projects
+- Firebase application development
+- Business software projects
+- AI integration projects
+- Software engineering collaboration
+- Open-source contributions
+
+---
+
+# 🌍 Languages
+
+- Urdu
+- English
+
+---
+
+# 📫 Connect With Me
+
+<p align="center">
+  <a href="https://github.com/malakizhar">
+    <img
+      src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white"
+      alt="Follow on GitHub"
+    />
+  </a>
+  <a href="https://www.softea.tech">
+    <img
+      src="https://img.shields.io/badge/Website-Visit%20SoftEA-00ADB5?style=for-the-badge&logo=googlechrome&logoColor=white"
+      alt="Visit website"
+    />
+  </a>
+  <a href="https://www.fiverr.com/izhar8583">
+    <img
+      src="https://img.shields.io/badge/Fiverr-Hire%20Me-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white"
+      alt="Fiverr profile"
+    />
+  </a>
+</p>
+
+---
+
+# 👀 Profile Visitors
+
+<p align="center">
+  <img
+    src="https://komarev.com/ghpvc/?username=malakizhar&label=Profile%20Visitors&color=00ADB5&style=for-the-badge"
+    alt="Profile visitor count"
+  />
+</p>
+
+---
+
+<p align="center">
+  <strong>Building useful web and mobile applications through technology and innovation.</strong>
+</p>
+
+<p align="center">
+  ⭐ Star my repositories if you find my projects useful.
+</p>
